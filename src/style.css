@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+h1 { margin-bottom: 8px; }
+.form-row { display: flex; gap: 8px; margin-bottom: 8px; }
+.form-row input, .form-row select { padding: 6px; flex: 1; }
+button { padding: 8px 12px; cursor: pointer; }
+.table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+.table th, .table td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+.table th { background: #f4f4f4; }
+.del-btn { color: white; background: #d9534f; border: none; padding: 6px 10px; }
